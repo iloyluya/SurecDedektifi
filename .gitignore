@@ -1,0 +1,24 @@
+
+
+# --- ortak ---
+node_modules/
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+dist/
+publish/
+.output/
+.nuxt/
+.data/
+TestResults/
+App_Data/
+workspace/
+*.db
+*.db-shm
+*.db-wal
+*.tsbuildinfo
+.env
+Thumbs.db
+.DS_Store
